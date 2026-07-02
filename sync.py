@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Wiki sync bot — generates Markdown docs from YAML sources and pushes to Outline."""
+"""Wiki sync bot : generates Markdown docs from YAML sources and pushes to Outline."""
 
 import json
 import os
