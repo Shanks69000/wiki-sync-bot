@@ -1,0 +1,29 @@
+---
+services:
+  - name: Uptime Kuma
+    description: Page de statut interne pour le monitoring de disponibilité des services
+    stack:
+      - Docker
+      - Nginx
+      - Authelia (SSO)
+    url: https://status.home.lab
+    owner: Équipe Infra
+    status: production
+
+  - name: Homer
+    description: Dashboard centralisé pour l'accès aux services internes
+    stack:
+      - Docker
+      - Nginx
+    url: https://home.lab
+    owner: Équipe Infra
+    status: production
+
+  - name: Authelia
+    description: Portail SSO avec authentification multi-facteurs
+    stack:
+      - Docker
+      - Redis
+    url: https://auth.home.lab
+    owner: Équipe Infra
+    status: production

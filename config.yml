@@ -1,0 +1,13 @@
+---
+outline:
+  # En dry-run, ces valeurs sont ignorées
+  base_url: "https://your-outline-instance.com"
+  collection_name: "Infrastructure"
+
+sources:
+  - file: sources/services.yml
+    template: service
+  - file: sources/servers.yml
+    template: server
+
+dry_run: true

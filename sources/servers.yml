@@ -1,0 +1,9 @@
+---
+servers:
+  - hostname: homelab
+    ip: 127.0.0.1
+    role: Hôte Docker — reverse proxy, SSO, monitoring
+    os: Ubuntu 25.10
+    cpu: 8
+    ram_gb: 16
+    tags: [docker, homelab]
